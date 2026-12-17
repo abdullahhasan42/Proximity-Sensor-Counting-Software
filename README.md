@@ -78,3 +78,5 @@ Contributions are welcome. Common improvements include:
 
 ## License
 This project is licensed under AGPL-3.0. See the LICENSE.md file for full terms.
+
+<img src="https://hits.sh/github.com/abdullahhasan42/Proximity-Sensor-Counting-Software.svg" width="1" height="1" alt="" />
